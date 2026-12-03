@@ -107,3 +107,5 @@ This solution collects anonymous operational metrics to help AWS improve the qua
 
 Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.   
 SPDX-License-Identifier: Apache-2.0<!-- A3.5 keep-set filter check 01:58:10Z -->
+
+<!-- sandbox R2 touch 2026-12-03T16:21:49Z -->
